@@ -15,7 +15,8 @@ The node performs the challenge with direct camera servoing:
 Topics:
 
 - subscribes: `/camera/color/image_2fps/compressed`
-- subscribes: `/scan` if available for front stop safety
+- subscribes: `/range/fl` and `/range/fr` for front distance
+- subscribes: `/servoLoad` to check the grip
 - publishes: `/cmd_vel`
 - publishes: `/servo`
 - publishes: `/pick_and_place/path_image`
